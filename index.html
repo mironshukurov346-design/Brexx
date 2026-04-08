@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brex</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+ <nav class="mx-auto max-w-[1200px] flex items-center justify-between px-4 h-[70px] font-roboto relative">
+  <div class="flex-shrink-0">
+    <img src="./imgs/Frame (46).png" alt="Brex Logo" class="h-6 w-auto" />
+  </div>
+
+  <ul class="hidden md:flex items-center gap-8 text-[16px] font-normal text-[#212121]">
+    <li class="flex items-center gap-1 cursor-pointer hover:text-gray-600">
+      Solutions <img src="./imgs/Group (9).png" alt="" class="h-2 w-2" />
+    </li>
+    <li class="flex items-center gap-1 cursor-pointer hover:text-gray-600">
+      Products <img src="./imgs/Group (9).png" alt="" class="h-2 w-2" />
+    </li>
+    <li class="cursor-pointer hover:text-gray-600">Why Brex?</li>
+    <li class="cursor-pointer hover:text-gray-600">Empower</li>
+    <li class="flex items-center gap-1 cursor-pointer hover:text-gray-600">
+      Resources <img src="./imgs/Group (9).png" alt="" class="h-2 w-2" />
+    </li>
+  </ul>
+
+  <div class="hidden md:flex items-center gap-6 text-[16px]">
+    <a href="#" class="text-[15px] font-medium text-[#212121] hover:text-gray-500">Open an account</a>
+    <a href="#" class="text-[15px] font-medium text-[#212121] hover:text-gray-500">Sign in</a>
+    <button class="rounded-full bg-[#FF6B3D] px-6 py-2.5 text-[15px] font-semibold text-white shadow-sm hover:bg-[#e85a2d] hover:shadow-md active:scale-95">
+      Contact sales
+    </button>
+  </div>
+
+  <div class="md:hidden">
+    <button id="mobile-menu-button" class="flex flex-col justify-between w-6 h-6 focus:outline-none">
+      <span class="block h-0.5 w-full bg-black"></span>
+      <span class="block h-0.5 w-full bg-black"></span>
+      <span class="block h-0.5 w-full bg-black"></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="absolute top-[70px] left-0 w-full bg-white shadow-md md:hidden hidden flex-col px-4 py-6 space-y-4">
+    <a href="#" class="block text-gray-900 font-medium">Solutions</a>
+    <a href="#" class="block text-gray-900 font-medium">Products</a>
+    <a href="#" class="block text-gray-900 font-medium">Why Brex?</a>
+    <a href="#" class="block text-gray-900 font-medium">Empower</a>
+    <a href="#" class="block text-gray-900 font-medium">Resources</a>
+    <hr class="border-gray-200" />
+    <a href="#" class="block text-gray-900 font-medium">Open an account</a>
+    <a href="#" class="block text-gray-900 font-medium">Sign in</a>
+    <button class="w-full rounded-full bg-[#FF6B3D] py-2.5 text-white font-semibold hover:bg-[#e85a2d]">
+      Contact sales
+    </button>
+  </div>
+</nav>
+<header class="max-w-[1200px] mx-auto flex flex-col md:flex-row items-center px-4 py-10 md:py-20">
+  <div class="flex-1 flex flex-col items-start text-center md:text-left">
+    <h1 class="text-3xl md:text-4xl font-bold mb-6">
+      Corporate cards and spend management teams actually love.
+    </h1>
+
+    <div class="flex flex-col sm:flex-row gap-4 mb-6">
+      <button class="bg-[#f2743e] text-white px-6 py-3 rounded-2xl font-medium hover:bg-[#e0632e] transition-colors">
+        Contact sales
+      </button>
+      <button class="bg-white text-gray-900 border border-gray-200 px-6 py-3 rounded-2xl font-medium hover:bg-gray-50 transition-colors">
+        Open an account
+      </button>
+    </div>
+
+    <div class="border-t border-gray-300 w-full mb-6"></div>
+
+    <div class="mb-4">
+      <h2 class="text-xl font-medium text-[#2D3139] mb-2">Brex for enterprise</h2>
+      <p class="text-gray-600 text-base leading-relaxed mb-2">
+        Easy-to-use corporate cards and spend management software in an integrated global solution.
+      </p>
+      <a href="#" class="text-[#f2743e] font-medium inline-flex items-center hover:text-[#e0632e]">
+        Learn more <span class="ml-2 transition-transform group-hover:translate-x-1">→</span>
+      </a>
+    </div>
+
+    <div>
+      <h2 class="text-xl font-medium text-[#2D3139] mb-2">Brex for startups</h2>
+      <p class="text-gray-600 text-base leading-relaxed mb-2">
+        Fast access to global cards, business account (send ACH and wires), spend management, and bill pay.
+      </p>
+      <a href="#" class="text-[#f2743e] font-medium inline-flex items-center hover:text-[#e0632e]">
+        Learn more <span class="ml-2 transition-transform group-hover:translate-x-1">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="flex-1 mt-10 md:mt-0 flex justify-center md:justify-end">
+    <img src="./imgs/IMAGE (46).png" alt="Brex hero" class="w-full max-w-sm md:max-w-md">
+  </div>
+</header>
+
+<script>
+  const menuButton = document.getElementById("mobile-menu-button");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuButton.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+
+    <main class="main">
+ <section class="mx-auto pt-20 max-w-[1200px] px-4">
+  <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+    <img src="./imgs/IMAGE (48).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (49).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (50).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (51).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (52).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (53).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (54).png" class="h-7 object-contain mx-auto" />
+    <img src="./imgs/IMAGE (55).png" class="h-7 object-contain mx-auto" />
+  </div>
+</section>
+
+
+      <h3 class="text-center mx-auto text-[#212121] text-[36px] mt-[170px]">
+        Solutions that work for you.
+      </h3>
+      <p class="text-[#212121] pt-[20px] text-center text-[20px]">
+        Brex meets you where you are — and takes you where you want to go.
+      </p>
+
+
+
+
+
+
+
+<div
+  class="grid grid-cols-1 md:grid-cols-2
+         min-h-screen pt-[50px]
+         max-w-[1400px] mx-auto
+         px-5 sm:px-8 md:px-12
+         gap-y-16 md:gap-y-0
+         gap-x-6 md:gap-x-12"
+>
+
+  <!-- ENTERPRISE -->
+  <section
+    class="relative overflow-hidden bg-black text-white
+           flex flex-col items-center
+           p-10 md:p-20"
+  >
+    <!-- diagonal pattern -->
+    <div
+      class="absolute inset-0 opacity-30
+             bg-[repeating-linear-gradient(135deg,rgba(255,255,255,0.05)_0,rgba(255,255,255,0.05)_1px,transparent_1px,transparent_8px)]">
+    </div>
+
+    <!-- content -->
+    <div class="relative z-10 max-w-md text-center mt-12 mb-16">
+      <h1 class="text-4xl md:text-5xl font-semibold mb-6">
+        Brex for enterprise.
+      </h1>
+      <p class="text-white/70 text-base md:text-lg mb-8 leading-relaxed">
+        Easy-to-use corporate cards and spend management software
+        in an integrated global solution.
+      </p>
+      <button
+        class="border border-white/60 px-8 py-3 rounded-full
+               hover:bg-white hover:text-black
+               transition duration-300 font-medium"
+      >
+        Learn more
+      </button>
+    </div>
+
+    <!-- phone -->
+    <img
+      src="./imgs/IMAGE (56).png"
+      class="relative z-10 w-64 md:w-80
+             transition duration-500
+             hover:-translate-y-2 hover:scale-[1.02]
+             drop-shadow-2xl"
+    />
+  </section>
+
+  <!-- STARTUPS -->
+  <section
+    class="relative overflow-hidden
+           bg-gradient-to-br from-orange-100 via-pink-50 to-orange-50
+           flex flex-col items-center
+           p-10 md:p-20"
+  >
+    <!-- wave pattern -->
+    <div
+      class="absolute inset-0 opacity-40
+             bg-[radial-gradient(circle_at_20%_20%,rgba(0,0,0,0.05)_2px,transparent_2px)]
+             bg-[length:24px_24px]">
+    </div>
+
+  
+    <div class="relative z-10 max-w-md text-center mt-12 mb-16">
+      <h1 class="text-4xl md:text-5xl font-semibold mb-6 text-black">
+        Brex for startups.
+      </h1>
+      <p class="text-black/70 text-base md:text-lg mb-8 leading-relaxed">
+        Fast access to global cards, business account (send ACH and wires),
+        spend management, and bill pay.
+      </p>
+      <button
+        class="border border-black/60 px-8 py-3 rounded-full
+               hover:bg-black hover:text-white
+               transition duration-300 font-medium"
+      >
+        Learn more
+      </button>
+    </div>
+
+    <img
+      src="./imgs/IMAGE (57).png"
+      class="relative z-10 w-[320px] md:w-[420px]
+             transition duration-500
+             hover:-translate-y-2 hover:scale-[1.02]
+             drop-shadow-2xl"
+    />
+  </section>
+
+</div>
+
+    </div>
+
+
+
+
+
+
+  <section class="max-w-[920px] mx-auto pt-20 px-6 md:px-0">
+  <h3 class="text-[32px] font-medium text-[#212121] mb-5">
+    Flexible spend limits for any need.
+  </h3>
+
+  <p class="text-[#212121] text-[20px] leading-relaxed max-w-[820px] mb-8">
+    Enable spend for any purpose — from travel to stipends to procurements —
+    at all levels of your company. All on one card. With controls built in.
+    That's the magic of budgets.
+  </p>
+
+  <button
+    class="inline-flex items-center
+           bg-white text-gray-900
+           border border-gray-200
+           px-8 py-4 rounded-2xl
+           font-medium
+           transition
+           hover:bg-gray-50
+           focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-200"
+  >
+    See how budgets work
+  </button>
+</section>
+
+
+
+<img
+  src="./imgs/IMAGE (58).png"
+  alt=""
+  class="
+    w-full
+    max-w-[320px]
+    mx-auto
+    mt-10
+
+    sm:max-w-[420px]
+    md:max-w-[520px]
+    lg:max-w-[640px]
+  "
+> 
+
+
+<section class="max-w-[1200px] mx-auto h-auto py-20">
+  <div class="flex flex-col items-center text-center px-6 md:px-0">
+    <img src="./imgs/IMAGE (49).png" alt="DoorDash Testimonial" class="w-full max-w-[300px] md:max-w-[400px]">
+    
+    <p class="mt-12 text-lg md:text-xl max-w-[600px]">
+      "DoorDash went from a 100-person startup to over 9,000 employees. We needed a solution that was innovative in the T&E space."
+    </p>
+    
+    <p class="mt-8 text-[#212121] font-semibold">
+      — Mike Kim, VP of Finance, DoorDash
+    </p>
+  </div>
+</section>
+
+
+<section class="max-w-[1200px] mx-auto mt-16 px-4 md:px-0">
+  <p class="text-center max-w-[697px] mx-auto text-2xl md:text-4xl font-semibold">
+    How our customers use Brex to power their companies.
+  </p>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20 bg-white">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+    <!-- Card 1 -->
+    <div class="group cursor-pointer flex flex-col">
+      <div class="bg-gray-50/50 border border-gray-100 rounded-lg p-8 flex items-center justify-center h-64 shadow-sm group-hover:shadow-md transition-all duration-300">
+        <img src="./imgs/IMAGE (59).png" alt="Empire" class="max-h-full w-auto object-contain">
+      </div>
+      <p class="text-gray-900 text-[1.1rem] leading-relaxed mb-6 mt-6 font-normal">
+        Empire enables spend and drives accountability in Orangetheory studios with Brex Empower.
+      </p>
+      <a href="#" class="text-[#ff5200] font-semibold hover:underline flex items-center gap-1 group/link">
+        Read case study 
+        <span class="inline-block transition-transform group-hover/link:translate-x-1">→</span>
+      </a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group cursor-pointer flex flex-col">
+      <div class="bg-gray-50/50 border border-gray-100 rounded-lg p-8 flex items-center justify-center h-64 shadow-sm group-hover:shadow-md transition-all duration-300">
+        <img src="./imgs/IMAGE (60).png" alt="Scale AI" class="max-h-full w-auto object-contain">
+      </div>
+      <p class="text-gray-900 text-[1.1rem] leading-relaxed mb-6 mt-6 font-normal">
+        Scale AI unblocks employee spend to ensure speed while boosting control and accountability.
+      </p>
+      <a href="#" class="text-[#ff5200] font-semibold hover:underline flex items-center gap-1 group/link">
+        Read case study 
+        <span class="inline-block transition-transform group-hover/link:translate-x-1">→</span>
+      </a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group cursor-pointer flex flex-col">
+      <div class="bg-gray-50/50 border border-gray-100 rounded-lg p-8 flex items-center justify-center h-64 shadow-sm group-hover:shadow-md transition-all duration-300">
+        <img src="./imgs/IMAGE (61).png" alt="Avenue One" class="max-h-full w-auto object-contain">
+      </div>
+      <p class="text-gray-900 text-[1.1rem] leading-relaxed mb-6 mt-6 font-normal">
+        Avenue One drives automation and accuracy, saving 15 hours a month with Brex Empower and NetSuite.
+      </p>
+      <a href="#" class="text-[#ff5200] font-semibold hover:underline flex items-center gap-1 group/link">
+        Read case study 
+        <span class="inline-block transition-transform group-hover/link:translate-x-1">→</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="border-t border-b border-gray-200">
+  <div class="grid grid-cols-2 md:grid-cols-4">
+    
+    <div class="border-r border-gray-200 py-12 flex items-center justify-center px-8">
+      <img src="./imgs/Frame (47).png" alt="TechCrunch" class="h-6 opacity-90 grayscale">
+    </div>
+
+    <div class="md:border-r border-gray-200 py-12 flex items-center justify-center px-8">
+      <img src="./imgs/Frame (48).png" alt="NY Times" class="h-7 opacity-90 grayscale">
+    </div>
+
+    <div class="border-r border-gray-200 py-12 flex items-center justify-center px-8 border-t md:border-t-0">
+      <img src="./imgs/Frame (49).png" alt="ZDNet" class="h-6 opacity-90 grayscale">
+    </div>
+
+    <div class="py-12 flex items-center justify-center px-8 border-t md:border-t-0">
+      <img src="./imgs/Frame (50).png" alt="Forbes" class="h-6 opacity-90 grayscale">
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-[#f9f9f9] py-24 px-6">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+    
+    <div class="max-w-xl text-left">
+      <h2 class="text-5xl md:text-6xl font-medium text-gray-900 mb-8 leading-tight">
+        See what Brex can do for you.
+      </h2>
+      <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+        Get in touch to learn how our spend solution can increase financial efficiency and speed for your company.
+      </p>
+      
+      <div class="flex flex-wrap gap-4">
+        <button class="bg-[#ff5200] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#e64a00] transition-colors">
+          Contact sales
+        </button>
+        <button class="bg-transparent border border-gray-300 text-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+          Open an account
+        </button>
+      </div>
+    </div>
+
+    <div class="relative w-full max-w-lg">
+      <img src="./imgs/IMAGE (62).png" alt="Brex Illustration" class="w-full h-auto drop-shadow-xl">
+    </div>
+
+  </div>
+</section>
+    </main>
+
+    <footer class="footer max-w-[1700px] h-[1196px] bg-[#171717]">
+<div class="pt-20 px-4 md:px-12 bg-gray-900 text-white">
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+    <div class="flex items-start">
+      <img src="./imgs/Frame (46).png" alt="Brex Logo" class="h-8 object-contain">
+    </div>
+
+
+    <ul class="list-disc space-y-2">
+      <li>Product</li>
+      <li>Business account</li>
+      <li>Credit card</li>
+      <li>Rewards</li>
+      <li>Financial modeling</li>
+      <li>Expense tracking</li>
+      <li>Spend management</li>
+      <li>Bill pay</li>
+      <li>Integrations</li>
+      <li>Brex API</li>
+      <li>Pro access</li>
+      <li>Security</li>
+      <li>Overview</li>
+    </ul>
+
+    <ul class="list-disc space-y-2">
+      <li>Company</li>
+      <li>About Brex</li>
+      <li>Careers</li>
+      <li>Contact</li>
+      <li>Press</li>
+      <li>Blog</li>
+    </ul>
+
+    
+    <ul class="list-disc space-y-2">
+      <li>Resources</li>
+      <li>Help</li>
+      <li>Status</li>
+      <li>Privacy</li>
+      <li>Legal agreement</li>
+      <li>Cookie preferences</li>
+    </ul>
+  </div>
+</div>
+<!-- bjk -->
+
+    <div class="bg-neutral-900 text-gray-400 text-xs leading-relaxed p-8 md:p-12">
+        <div class="max-w-7xl mx-auto space-y-4">
+            <!-- Copyright -->
+            <p>
+                ©2022 Brex, Inc. ("Brex") and the Brex logo are registered trademarks.
+            </p>
+
+            <!-- Brex Inc Notice -->
+            <p>
+                Brex Inc. provides the Brex Mastercard® Corporate Credit Card, issued by Emigrant Bank, Member FDIC or Fifth Third Bank, NA., Member FDIC. Use of Brex's user data access application programming interfaces is subject to the 
+                <a href="#" class="text-blue-400 hover:underline">Brex Access Agreement</a>. Use of Brex Empower and other Brex products is subject to the 
+                <a href="#" class="text-blue-400 hover:underline">Platform Agreement</a>.
+            </p>
+
+            <!-- Brex Treasury Notice -->
+            <p>
+                Brex Treasury LLC (Brex Treasury®) is an affiliate of Brex and a member of FINRA and SIPC that provides Brex Cash, an account that allows customers to sweep uninvested cash balances into certain money market mutual funds or FDIC-insured bank accounts at Brex's partner banks, such as JPMorgan Chase Bank, Member FDIC. A list of partner banks is available at 
+                <a href="#" class="text-blue-400 hover:underline">https://www.brex.com/legal</a>.
+            </p>
+
+            <!-- Investment Risk Warning -->
+            <p>
+                Investing in securities products involves risk and you could lose money. Brex Treasury is not a bank nor an investment adviser and your Brex Cash account is not an FDIC-insured bank account. *Your account earns yield on a annual basis. The figure shown here is an estimate of the annualized yield based on the average performance of the past seven days.* Yield is variable and fluctuates. Carefully consider a fund's investment objectives, risks, charges and expenses, as described in the applicable mutual fund's prospectus. Contact us for a copy of the fund prospectus. Past performance does not guarantee future results, which may vary.
+            </p>
+
+            <!-- SIPC Protection -->
+            <p>
+                SIPC currently protects the assets in each of your securities accounts at Brex Treasury up to $500,000 (including $250,000 for claims for cash). Please see 
+                <a href="https://www.sipc.org/" class="text-blue-400 hover:underline">https://www.sipc.org/</a>. This is not an offer, solicitation of an offer, recommendation or advice to buy or sell any security, financial product, instrument or to open a brokerage account in any jurisdiction where Brex Treasury is not registered or licensed, as applicable. See the 
+                <a href="#" class="text-blue-400 hover:underline">Background of Brex Treasury</a> or its investment professionals on 
+                <a href="#" class="text-blue-400 hover:underline">FINRA's BrokerCheck website</a>. Please visit the 
+                <a href="#" class="text-blue-400 hover:underline">Brex important legal disclosures</a>.
+            </p>
+
+            <!-- Final Disclaimer -->
+            <p>
+                Brex does not provide, nor does it guarantee, any third-party product, service, information, or recommendation and may pay third parties and/or be paid by them for customer referrals. Services may be provided by Brex Payments LLC (NMLS #2035354).
+            </p>
+        </div>
+    </div>
+    </footer>
+
+</html>
